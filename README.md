@@ -1,2 +1,3 @@
 # artceo.github.io
-demo version DOFAMIN
+
+Demo website for Dofamin coffee bar.
